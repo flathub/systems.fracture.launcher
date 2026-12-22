@@ -57,8 +57,8 @@ modules:
         /app/share/icons/hicolor/512x512/apps/$FLATPAK_ID.png
     sources:
       - type: git
-        url: https://github.com/parker-andrew-forks/fracture.git
-        commit: 6f4b569cb85078fcfc5141479d1bba10304c9355
+        url: https://github.com/parker-bryce-andrew/fracture.git
+        commit: b04674ac07d9d22f7bc895c17b499214a2493a13
       - cargo-fracture-sources.json
 
   - name: launcher-build
