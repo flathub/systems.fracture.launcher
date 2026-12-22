@@ -58,7 +58,7 @@ modules:
     sources:
       - type: git
         url: https://github.com/parker-bryce-andrew/fracture.git
-        commit: b04674ac07d9d22f7bc895c17b499214a2493a13
+        commit: b2d2124e2cdb6425f35df4b99397926a4ca0a6d3
       - cargo-fracture-sources.json
 
   - name: launcher-build
