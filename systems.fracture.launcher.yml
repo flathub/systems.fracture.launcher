@@ -1,9 +1,9 @@
 id: systems.fracture.launcher
 runtime: org.gnome.Platform
-runtime-version: "50"
+runtime-version: "51"
 sdk: org.gnome.Sdk
 sdk-extensions:
-  - org.freedesktop.Sdk.Extension.llvm20
+  - org.freedesktop.Sdk.Extension.llvm23
   - org.freedesktop.Sdk.Extension.rust-stable
 finish-args:
   - --share=ipc
@@ -24,8 +24,8 @@ finish-args:
   - --env=DCONF_USER_CONFIG_DIR=.config/dconf
   - --env=GIO_EXTRA_MODULES=/app/lib/gio/modules/
 build-options:
-  append-path: /usr/lib/sdk/rust-stable/bin:/usr/lib/sdk/llvm20/bin
-  prepend-ld-library-path: /usr/lib/sdk/llvm20/lib
+  append-path: /usr/lib/sdk/rust-stable/bin:/usr/lib/sdk/llvm23/bin
+  prepend-ld-library-path: /usr/lib/sdk/llvm23/lib
 command: launcher
 modules:
   - name: fracture-build
@@ -58,7 +58,7 @@ modules:
     sources:
       - type: git
         url: https://github.com/parker-bryce-andrew/fracture.git
-        commit: 7ab7f974141e54c9be6af5f40366aecbad77bb25
+        commit: b2d2124e2cdb6425f35df4b99397926a4ca0a6d3
       - cargo-fracture-sources.json
 
   - name: launcher-build
